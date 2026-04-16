@@ -1,0 +1,61 @@
+model:
+  base_weights: "/fast_data/default_models/yolo11x.pt"
+
+dataset:
+  path: "/fast_data/rwm_dataset_yolov11/dataset.yaml"
+  img_size: 1600
+
+training:
+  epochs: 300 
+  batch_size: 4 
+  workers: 16
+  device: "0"
+  patience: 0 
+  save_period: 1
+  cache_images: true
+  rect: false
+  resume: false
+  close_mosaic: 0
+  max_det: 10000
+  agnostic_nms: true
+  enable_validation: true
+  box_loss_gain: 7.5
+  cls_loss_gain: 2.0
+  dfl_loss_gain: 1.5
+  label_smoothing: 0.0
+
+optimizer:
+  name: "AdamW" 
+  lr0: 0.001   
+  lrf: 0.001      
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 1.0 
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+
+augmentation:
+  enable_augment: true
+  hsv_h: 0.01
+  hsv_s: 0.4 
+  hsv_v: 0.2 
+  degrees: 2.0 
+  translate: 0.05 
+  scale: 0.15 
+  shear: 0.0
+  perspective: 0.0
+  flipud: 0.5 
+  fliplr: 0.5 
+  mosaic: 0.5 
+  mixup: 0.0
+  copy_paste: 0.0
+
+loss:
+  type: "focal" 
+  focal_loss_gamma: 1.5 
+
+output:
+  project: "/fast_data/auloke_training_runs/"
+  name: "cropweedx_2.5.0"
+  exist_ok: true 
+  verbose: true

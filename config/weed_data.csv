@@ -1,0 +1,343 @@
+ColorHex,EppoCode,Parent,PlantId,Taxonomy,NameEnglish
+#CED6FE,1DAUG,-46,-222,Genus,Daucus
+#12EE5B,1PHSG,-14,-221,Genus,Phaseolus
+#BA6FAA,1QUEG,-219,-220,Genus,Quercus
+#AEF808,1FAGF,-101,-219,Family,Fagaceae
+#EB15DC,1OEOG,-217,-218,Genus,Oenothera
+#0AFCF6,1ONAF,-101,-217,Family,Onagraceae
+#DDD923,1IUGG,-214,-215,Genus,Juglans
+#F7094D,1JUGF,-101,-214,Family,Juglandaceae
+#15F010,1FRXG,-212,-213,Genus,Fraxinus
+#2AD65B,1OLEF,-101,-212,Family,Oleaceae
+#0AE0F6,1ALLG,-210,-211,Genus,Allium
+#F15A0F,1AMYF,-100,-210,Family,Amaryllidaceae
+#7A819D,PAVSA,-208,-209,Species,Pastinak
+#7A819B,1PAVG,-46,-208,Genus,Pastinaca
+#b8c5d9,RAPSO,-78,-207,Species,Olieræddike
+#f5cbca,LUPAL,-204,-206,Species,Lupinus albus
+#4b4add,LUPAN,-204,-205,Species,Lupinus angustifolius
+#8374b9,1LUPG,-14,-204,Genus,Lupinus
+#6552a8,FAGES,-202,-203,Species,Fagopyrum esculentum
+#6552a8,1FAGG,-5,-202,Genus,Fagopyrum
+#2e6478,SPQOL4,-137,-201,Species,Spinat tvetydig
+#ac36d1,1EQUC,-13,-200,Equisetopsida,Equisetopsida
+#d9ce59,1PINC,-13,-199,Pinopsida,Pinopsida
+#5c40d3,1ANGC,-13,-198,Class,Angiospermae
+#50ffd0,PIESI,-196,-197,Species,Picea sitchensis
+#6150ff,1PIEG,-195,-196,Genus,Picea
+#50d2ff,1PINF,-199,-195,Family,Pinaceae
+#c9d15c,PHCTA,-193,-194,Species,Phacelia tanacetifolia
+#c8d16c,1PHCG,-21,-193,Genus,Phacelia
+#cf6184,PSEZ,-1,-192,,Plant Stem Emergence Zone
+#618dcf,BRSOL,-76,-191,Species,Hvidkål
+#af0db5,XANST,-188,-190,Species,Xanthium strumarium
+#9e841b,XANSP,-188,-189,Species,Xanthium spinosum
+#9e841b,1XANG,-19,-188,Genus,Xanthium
+#631b9e,SHRAR,-186,-187,Species,Sherardia arvensis
+#284f4a,1SHRG,-29,-186,Genus,Sherardia
+#1f3d39,SETVE,-129,-185,Species,Setaria verticillata
+#502c59,SORHA,-183,-184,Species,Sorghum halepense
+#4a6a75,1SORG,-26,-183,Genus,Sorghum
+#203840,SCAPV,-181,-182,Species,Scandix pecten-veneris
+#520e61,1SCAG,-46,-181,Genus,Scandix
+#a8805d,SASKA,-179,-180,Species,Salsola kali
+#29183d,1SASG,-20,-179,Genus,Salsola
+#7aba1b,CRYRI,-177,-178,Species,Ridolfia segetum
+#1b53ba,1RDFG,-46,-177,Genus,Ridolfia
+#6aba15,POLSS,-95,-176,Species,Polygonum sp.
+#a3bf2c,PHAMI,-173,-175,Species,Phalaris minor
+#a4ce3b,PHABR,-173,-174,Species,Phalaris brachystachys
+#35f4b5,1PHAG,-26,-173,Genus,Phalaris
+#a3bf2c,LITAR,-171,-172,Species,Buglossoides arvensis
+#3e54f5,1BUOG,-21,-171,Genus,Buglossoides
+#a3bf2c,LACSE,-169,-170,Species,Lactuca serriola
+#3e54f5,1LACG,-19,-169,Genus,Lactuca
+#33eb32,KCHSC,-167,-168,Species,Bassia scoparia
+#239aef,1BAFG,-20,-167,Genus,Bassia
+#639a14,GERSS,-84,-166,Species,Geranium sp.
+#a2cfc3,DIPER,-164,-165,Species,Diplotaxis erucoides
+#3c53ee,1DIPG,-8,-164,Genus,Diplotaxis
+#bebec1,DIGSA,-162,-163,Species,Digitaria sanguinalis
+#33e4e5,1DIGG,-26,-162,Genus,Digitaria
+#bfae2b,DATST,-160,-161,Species,Datura stramonium
+#3563f4,1DATG,-30,-160,Genus,Datura
+#baaf6e,CYPRO,-158,-159,Species,Cyperus rotundus
+#396344,1CYPG,-157,-158,Genus,Cyperus
+#60d2fe,1CYPF,-100,-157,Family,Cyperaceae
+#baff67,CHYSS,-155,-156,Species,Chrysanthemum sp.
+#396347,1CHYG,-19,-155,Genus,Chrysanthemum
+#26244d,CENDI,-138,-154,Species,Centaurea diffusa
+#174521,BRODI,-117,-153,Species,Bromus diandrus
+#9a679e,AVEST,-116,-152,Species,Avena sterilis
+#9a679e,AMASS,-47,-151,Species,Amaranthus spinosus
+#300c33,AMABL,-47,-150,Species,Amaranthus blitoides
+#60d2ff,1MAVF,-101,-149,Family,Malvaceae
+#baff60,ABUTH,-147,-148,Species,Abutilon theophrasti
+#60ffb0,1ABUG,-149,-147,Genus,Abutilon
+#e06666,SPQOL3,-137,-146,Species,Spinat mix - stresset og med svamp
+#ffd960,SPQOL2,-137,-145,Species,Spinat stresset af svamp
+#a81d34,FRAAN,-143,-144,Species,Havejordbær
+#5f1aa3,1FRAG,-37,-143,Genus,Fragaria
+#db70d1,SPQOL1,-137,-142,Species,Spinat stresset men ingen svamp
+#387a61,SPQOL0,-137,-141,Species,Spinat rask
+#96268b,SOLTU1,74,-140,Species,Kartoffel stresset
+#269631,SOLTU0,74,-139,Species,Kartoffel rask
+#42f5e9,1CENG,-19,-138,Genus,Centaurea
+#275443,SPQOL,-136,-137,Species,Spinacia oleracea
+#10412f,1SPQG,-20,-136,Genus,Spinacia
+#df1756,1ACRG,-134,-135,Genus,Acer
+#17cedf,1SAPF,-101,-134,Family,Sapindaceae
+#de38c7,1ZHDG,-26,-133,Genus,Schedonorus
+#335c24,1ZEAG,-26,-132,Genus,Zea
+#461fe6,1VLPG,-26,-131,Genus,Vulpia
+#8b0856,1TRZG,-26,-130,Genus,Triticum
+#17df40,1SETG,-26,-129,Genus,Setaria
+#b32a9d,1SECG,-26,-128,Genus,Secale
+#4472d7,1POAG,-26,-127,Genus,Poa
+#47016c,1PHRG,-26,-126,Genus,Phragmites
+#f32231,1PHLG,-26,-125,Genus,Phleum
+#6604a8,1LOLG,-26,-124,Genus,Lolium
+#2716f5,1HORG,-26,-123,Genus,Hordeum
+#edad3d,1HOLG,-26,-122,Genus,Holcus
+#f0cdf2,1FESG,-26,-121,Genus,Festuca
+#fc370e,1ELYG,-26,-120,Genus,Elymus
+#b28121,1ECHG,-26,-119,Genus,Echinochloa
+#2082f3,1DACG,-26,-118,Genus,Dactylis
+#4ece24,1BROG,-26,-117,Genus,Bromus
+#7d08a4,1AVEG,-26,-116,Genus,Avena
+#afa501,1APEG,-26,-115,Genus,Apera
+#aa556e,1ALOG,-26,-114,Genus,Alopecurus
+#9f059a,1AGSG,-26,-113,Genus,Agrostis
+#9403a4,1VIOG,-32,-112,Genus,Viola
+#421a20,1URTG,-31,-111,Genus,Urtica
+#3eb830,1HERG,-46,-110,Genus,Heracleum
+#7a5759,1AETG,-46,-109,Genus,Aethusa
+#5ae921,1SOLG,-30,-108,Genus,Solanum
+#7fdf1d,1GALG,-29,-107,Genus,Galium
+#ed62dd,1PTLG,-37,-106,Genus,Potentilla
+#1e851b,1APHG,-37,-105,Genus,Aphanes
+#e75c50,1RANG,-45,-104,Genus,Ranunculus
+#ce8aff,1ANGG,-44,-103,Genus,Anagallis
+#b1a740,1PAPG,-28,-102,Genus,Papaver
+#2C00F4,PPPDD,-198,-101,,2-Kimbladet
+#760093,PPPMM,-198,-100,,1-Kimbladet
+#e54820,1FUMG,-28,-99,Genus,Fumaria
+#c9a325,1PORG,-43,-98,Genus,Portulaca
+#3f8384,1RUMG,-5,-97,Genus,Rumex
+#bfcc36,1PRAG,-5,-96,Genus,Persicaria
+#6084b4,1POLG,-5,-95,Genus,Polygonum
+#d80425,1FOPG,-5,-94,Genus,Fallopia
+#5d8a37,1VERG,-4,-93,Genus,Veronica
+#a16cb7,1PLAG,-4,-92,Genus,Plantago
+#9e4234,1EPIG,-42,-91,Genus,Epilobium
+#4efbfc,1PIBG,-14,-90,Genus,Pisum
+#cc30cc,1STAG,-27,-89,Genus,Stachys
+#a80a50,1MENG,-27,-88,Genus,Mentha
+#d79fbd,1LAMG,-27,-87,Genus,Lamium
+#f8a60e,1GAEG,-27,-86,Genus,Galeopsis
+#cf8aba,1IUNG,-41,-85,Genus,Juncus
+#639145,1GERG,-25,-84,Genus,Geranium
+#399f22,1EROG,-25,-83,Genus,Erodium
+#d1c842,1EPHG,-3,-82,Genus,Euphorbia
+#a5f320,1THLG,-8,-81,Genus,Thlaspi
+#67e674,1SING,-8,-80,Genus,Sinapis
+#c59e67,1RORG,-8,-79,Genus,Rorippa
+#c04a46,1RAPG,-8,-78,Genus,Raphanus
+#cf69db,1CAPG,-8,-77,Genus,Capsella
+#9d71c5,1BRSG,-8,-76,Genus,Brassica
+#73068e,1ARBG,-8,-75,Genus,Arabidopsis
+#b4ca0c,1CONG,-23,-74,Genus,Convolvulus
+#619950,1TUSG,-19,-73,Genus,Tussilago
+#5a8bd8,1TPMG,-19,-72,Genus,Tripleurospermum
+#a42f74,1TARG,-19,-71,Genus,Taraxacum
+#6bf2b8,1SONG,-19,-70,Genus,Sonchus
+#4f226a,1SENG,-19,-69,Genus,Senecio
+#5f0bf7,1LAPG,-19,-68,Genus,Lapsana
+#772d20,1KYUG,-19,-67,Genus,Cyanus
+#8a5960,1JACG,-19,-66,Genus,Jacobaea
+#452450,1GNAG,-19,-65,Genus,Gnaphalium
+#4ef433,1GBNG,-19,-64,Genus,Glebionis
+#918f4c,1GASG,-19,-63,Genus,Galinsoga
+#fe6d90,1CIRG,-19,-62,Genus,Cirsium
+#18adb1,1BIDG,-19,-61,Genus,Bidens
+#7b9e10,1ARTG,-19,-60,Genus,Artemisia
+#35ba8e,1ANTG,-19,-59,Genus,Anthemis
+#1a4e97,1ACHG,-19,-58,Genus,Achillea
+#2ca5b5,1STEG,-22,-57,Genus,Stellaria
+#784a13,1SPRG,-22,-56,Genus,Spergula
+#66e912,1SILG,-22,-55,Genus,Silene
+#66222e,1CERG,-22,-54,Genus,Cerastium
+#739200,1MYOG,-21,-53,Genus,Myosotis
+#db5336,1ANCG,-21,-52,Genus,Anchusa
+#fec41c,1AMSG,-21,-51,Genus,Amsinckia
+#385673,1CHEG,-20,-50,Genus,Chenopodium
+#2973c9,1BEAG,-20,-49,Genus,Beta
+#7d63c0,1ATXG,-20,-48,Genus,Atriplex
+#e3145d,1AMAG,-20,-47,Genus,Amaranthus
+#89c1c0,1UMBF,-101,-46,Family,Apiaceae
+#cd8fa1,1RANF,-101,-45,Family,Ranunculaceae
+#8ab0d1,1PRIF,-101,-44,Family,Primulaceae
+#610d12,1PORF,-101,-43,Family,Portulacaceae
+#8d882b,1ONAF,-101,-42,Family,Onagraceae
+#5d4a32,1JUNF,-101,-41,Family,Juncaceae
+#5952ae,1EQUF,-200,-40,Family,Equisetaceae
+#f5a049,1ANIMK,-1,-39,Kingdom,Dyr
+#f6fe3b,PTLRE,-106,-38,Species,Krybende potentil
+#e092e6,1ROSF,-101,-37,Family,Rosaceae
+#16007D,1CRUG,-19,-36,Genus,Carduus
+#96cba7,1TRFG,-14,-35,Genus,Kløver
+#b22557,PIBSA,-90,-34,Species,Mark-ært
+#be5d18,1VICG,-14,-33,Genus,Vikke
+#437bdd,1VIOF,-101,-32,Family,Violaceae
+#0b9a78,1URTF,-101,-31,Family,Urticaceae
+#d658e3,1SOLF,-101,-30,Family,Solanaceae
+#c51206,1RUBF,-101,-29,Family,Rubiaceae
+#761d7d,1PPAF,-101,-28,Family,Papaveraceae
+#2ae9d6,1LAMF,-101,-27,Family,Lamiaceae
+#2fe40e,1GRAF,-100,-26,Family,Græsser
+#eb0b3f,1GERF,-101,-25,Family,Geraniaceae
+#74521c,1EQUG,-40,-24,Genus,Equisetum
+#2b1291,1COVF,-101,-23,Family,Convolvulaceae
+#8e9d0a,1CAFF,-101,-22,Family,Caryophyllaceae
+#e7b3e9,1BORF,-101,-21,Family,Boraginaceae
+#25ec70,1AMAF,-101,-20,Family,Amaranthaceae
+#D66922,1COMF,-101,-19,Family,Kurvblomst
+#D00B6F,SONAS,-70,-18,Species,Ru svinemælk
+#21ECF7,SONOL,-70,-17,Species,Almindelig svinemælk
+#54C6B1,VICHI,-33,-16,Species,Tofrøet vikke 
+#48C790,VICFX,-33,-15,Species,Hestebønne
+#657AA6,1LEGF,-101,-14,Family,Fabaceae
+#0fa21a,1PLAK,-1,-13,Kingdom,Plante
+#497854,1CRUF,-101,-8,Family,Korsblomstrede
+#722E98,NNNGG,-26,-7,non-taxonomic,Korn dyrket
+#704A8A,1MATG,-19,-6,Genus,Matricaria
+#B43325,1POLF,-101,-5,Family,Pileurt
+#7A819C,1PLAF,-101,-4,Family,Ærenpris
+#885135,1EUPF,-101,-3,Family,Vortemælk
+#FF0000,3UNCLK,,-1,,Ikke Grupperet
+#E9E934,,-1,0,,Ikke kategoriserbart
+#9A17F9,ANGAR,-103,1,Species,Arve rød
+#ECE741,CONAR,-74,5,Species,Snerle ager
+#8A3864,CONCA,-74,8,Species,Bakkestjerne canadisk
+#29C18C,HERMZ,-110,9,Species,Bjørneklo kæmpe
+#703FE5,SENVU,-69,11,Species,Brandbæger alm.
+#3040E4,SENVE,-69,12,Species,Brandbæger vår
+#E41DEB,SENJA,-66,13,Species,Brandbæger eng
+#8AFADA,BIDTR,-61,16,Species,Brøndsel fliget
+#84E929,ARTVU,-60,20,Species,Bynke grå
+#87A7A0,EPIMO,-91,22,Species,Dueurt glat
+#2BB42E,APHAR,-105,23,Species,Dværgløvefod alm.
+#085029,HOLLA,-122,24,Species,Fløjlsgræs
+#78E9B8,MYOAR,-53,26,Species,Forglemmigej mark
+#CB77B2,STEME,-57,27,Species,Fuglegræs
+#ACF0C3,TUSFA,-73,28,Species,Følfod
+#D13B54,SETVI,-129,30,Species,Skærmaks grøn
+#F304A2,CHEAL,-50,31,Species,Gåsefod hvidmelet
+#1229B4,ARBTH,-75,32,Species,Gåsemad
+#4DDED8,ANTAR,-59,33,Species,Gåseurt ager
+#3C161E,GAETE,-86,39,Species,Almindelig Hanekro
+#71BD2D,ECHCG,-119,40,Species,Hanespore alm.
+#ED38BC,LAPCO,-68,42,Species,Haremad
+#470E17,BROMO,-117,45,Species,Hejre blød
+#7A8E78,BROST,-117,46,Species,Hejre gold
+#0299C3,EROCI,-83,50,Species,Hejrenæb
+#E6002E,AETCY,-109,54,Species,Hundepersille
+#864D9F,AGSST,-113,57,Species,Hvene kryb
+#6B2833,CERFO,-54,66,Species,Hønsetarm alm.
+#CC4888,FUMOF,-99,67,Species,Jordrøg læge
+#3615AF,BRSRA,-76,68,Species,Kål ager
+#A154CD,MATIN,-72,71,Species,Kamille lugtløs
+#B5B24C,MATMT,-6,72,Species,Kamille skive
+#092F7C,MATCH,-6,73,Species,Kamille vellugtende
+#1466C1,SOLTU,-108,74,Species,Kartoffel
+#41F442,RAPRA,-78,75,Species,Kiddike
+#138471,CENCY,-138,81,Species,Kornblomst
+#D62857,GASSS,-63,82,Species,Kortstråle
+#16277A,LYCAR,-52,83,Species,Krumhals
+#BA650D,STAPA,-89,84,Species,Kærgaltetand
+#086F51,MELNO,-55,85,Species,Limurt nat
+#DCFF8F,MENAR,-88,87,Species,Mynte ager
+#4DDC26,ATXPA,-48,89,Species,Mælde svine
+#06A513,TAROF,-71,90,Species,Mælkebøtte
+#84BA7D,SOLNI,-108,91,Species,Natskygge sort
+#2F88C5,URTUR,-111,94,Species,Nælde liden
+#700A83,URTDI,-111,95,Species,Nælde stor
+#851D1B,CHYSE,-64,98,Species,Okseøje gul
+#1EB030,EQUAR,-24,100,Species,Padderokke ager
+#CE36D0,THLAR,-81,101,Species,Pengeurt
+#E0621B,POLLA,-96,103,Species,Pileurt bleg
+#DFF4E9,POLPE,-96,104,Species,Pileurt fersken
+#E1DA0C,POLCO,-94,105,Species,Pileurt snerle
+#5ADC47,POLAM,-96,106,Species,Pileurt vand
+#AA4D17,POLAV,-95,107,Species,Pileurt vej
+#78C29D,MELAL,-55,109,Species,Pragtstjerne aften
+#07AF27,RANRE,-104,110,Species,Ranunkel lav
+#D7DEFF,POATR,-127,116,Species,Rapgræs alm.
+#A940BC,POAAN,-127,117,Species,Rapgræs enårig
+#A45933,ACHMI,-58,120,Species,Røllike alm.
+#4640A0,SINAR,-80,131,Species,Sennep ager
+#257C10,IUNMT,-85,138,Species,Siv strand
+#33EC79,RUMOB,-97,139,Species,Skræppe butbladet
+#6B679B,RUMCR,-97,141,Species,Skræppe kruset
+#588F00,GALAP,-107,145,Species,Burresnerre
+#6B4C7A,SPRAR,-56,146,Species,Spergel alm.
+#83AEE6,AVESA,-116,148,Species,Spildkorn havre
+#EC562E,VIOAR,-112,149,Species,Ager-Stedmoderblomst
+#B3393A,TRZAX,-130,150,Species,Spildkorn hvede
+#6A18C7,SECCE,-128,151,Species,Spildkorn rug
+#0CA526,GERMO,-84,152,Species,Blød storkenæb
+#0B5B4E,SONSS,-70,157,Species,Svinemælk
+#34ABE8,PHRCO,-126,159,Species,Tagrør
+#55806C,CIRAR,-62,162,Species,Agertidsel
+#790516,LAMSS,-87,167,Species,Tvetand
+#E3F4F7,PAPRH,-102,173,Species,Valmue korn
+#9F9C05,PLAMA,-92,175,Species,Vejbred glat
+#7e0774,PLALA,-92,176,Species,Vejbred lancet
+#6D712C,RORSY,-79,178,Species,Vejguldkarse
+#E0C01F,EPHHE,-82,179,Species,Vortemælk skærm
+#A591C6,EPHPE,-82,181,Species,Vortemælk gaffel
+#1E56AA,VLPMY,-131,182,Species,Væselhale stor
+#F4EDB6,VERPE,-93,183,Species,Ærenpris storkronet
+#4F0CA1,VERHE,-93,185,Species,Ærenpris vedbend
+#C17296,VERAR,-93,187,Species,Ærenpris mark
+#BA7A17,CAPBP,-77,191,Species,Hyrdetaske
+#BC8629,APESV,-115,194,Species,Vindaks
+#887B88,AMSCA,-51,196,Species,Gulurt
+#F1960F,IUGRE,-215,197,Species,Vadnød
+#9EFC04,GALOD,-107,198,Species,Skovmærke
+#03FD98,PHSVN,-221,199,Species,buskbønne
+#CFFDEA,BEAVD,-49,200,Species,rødbede
+#E1FECE,DAUCA,-222,201,Species,gulerod
+#E51BB0,ALLCE,-211,326,Species,løg
+#76F9EB,LOLPE,-124,955,Species,Rajgræs alm.
+#AFF030,FESRU,-121,956,Species,Svingel rød
+#281DCB,BRSNN,-76,987,Species,Raps
+#3D41D3,ALOMY,-114,988,Species,Rævehale ager
+#6861E7,HORVX,-123,994,Species,Spildkorn byg
+#8C2130,AVEFA,-116,995,Species,Flyvehavre
+#50272A,AGRRE,-120,996,Species,Kvik alm.
+#FF20A4,ALOGE,-114,1117,Species,Rævehale knæbøjet
+#0C5195,GNAUL,-65,1302,Species,Evighedsblomst sump
+#871FD5,LOLMU,-124,2020,Species,Rajgræs ital.
+#357753,FESPR,-133,2110,Species,engsvingel
+#BAEAB9,FESOV,-121,2120,Species,Svingel stivbladet
+#91839D,FESAR,-133,2160,Species,Svingel strand
+#244032,PHLPR,-125,2210,Species,Timothé
+#B608C9,POAPR,-127,2230,Species,Rapgræs eng
+#694988,DACGL,-118,2290,Species,Hundegræs
+#58C3CC,TRFRE,-35,2410,Species,Kløver hvid
+#9198CD,TRFPR,-35,2420,Species,Kløver rød
+#EF42F5,AMAGR,-47,2430,Species,Græsk amarant
+#76D41E,POROL,-98,2440,Species,Portulak
+#E3ED1F,ZEAMX,-132,2450,Species,Majs
+#1B2E96,BEAVA,-49,2460,Species,Sukkerroe
+#cb4b8c,SIPIN,2480,2470,Species,Silphium integrifolium
+#f18c4c,1SIPG,-19,2480,Genus,Silphium
+#da5f04,1GLXG,-14,2490,Genus,Glycine
+#b73c46,GLXMA,2490,2500,Species,Glycine max
+#2d4396,SORVU,-183,2510,Species,Sorghum bicolor
+#8f7b27,1PULG,-19,2520,Genus,Pulicaria
+#1da047,PULDY,2520,2530,Species,Pulicaria dysenterica
+#bb1d5b,GASPA,-63,2540,Species,Galinsoga parviflora
+#FC4C02,LENCU,-223,202,Species,linse
+#FC4C01,1LENG,-14,-223,Genus,Lens
