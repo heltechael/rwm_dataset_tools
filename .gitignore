@@ -82,5 +82,5 @@ training/scripts/runs/
 *.tmp
 tmp/
 .history
-!README.md
 *.md
+!README.md
